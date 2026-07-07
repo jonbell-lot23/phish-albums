@@ -1,0 +1,13 @@
+---
+interface Props {
+  name: string;
+  href: string;
+  more?: number;
+}
+
+const { name, href, more } = Astro.props;
+---
+
+<a href={href} class="cite" target="_blank" rel="noopener noreferrer">
+  {name}{more && more > 0 ? ` +${more}` : ''}
+</a>
